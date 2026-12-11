@@ -1,0 +1,32 @@
+<!doctype html><html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SOLVUR Update für Leseköpfe</title>
+<style>
+body{margin:0;background:#F5F7FA;color:#0B1A33;font:16px/1.5 Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+main{max-width:720px;margin:48px auto;padding:0 20px}
+h1{font-size:26px;margin:0 0 6px}p{margin:0 0 14px;color:#4A5A72}
+.card{background:#fff;border:1px solid #DFE4EC;border-radius:14px;padding:20px 22px;margin:18px 0}
+.big{display:block;font:600 18px/1.4 ui-monospace,SFMono-Regular,Menlo,monospace;color:#0F2547;background:#EEF1F7;border-radius:10px;padding:12px 14px;margin:8px 0 4px;word-break:break-all}
+.st{display:flex;align-items:center;gap:10px;color:#0B1A33;margin:0}.st i{width:10px;height:10px;border-radius:50%;background:#2F7A5C;flex:none}
+ol{margin:8px 0 0;padding-left:20px}li{margin:4px 0}
+table{width:100%;border-collapse:collapse;font-size:14.5px}td{padding:8px 0;border-top:1px solid #E8ECF2;vertical-align:top}
+td:first-child{padding-right:14px}td code{font:13.5px ui-monospace,SFMono-Regular,Menlo,monospace;word-break:break-all}
+small{color:#6E7C91}
+</style></head><body><main>
+<h1>SOLVUR Update für Leseköpfe</h1>
+<p>Hier holen sich Leseköpfe die SOLVUR-Firmware.</p>
+<div class="card"><p class="st"><i></i>Firmware lesekopf-19 liegt bereit</p></div>
+<div class="card"><b>So geht's</b>
+<ol><li>Lesekopf im Browser öffnen, <b>Firmware-Update</b> wählen.</li>
+<li>Bei <b>OTA-URL</b> eintragen:<span class="big">http://update.solvur.de/lesekopf</span>
+<small>Das gilt für ESP8266-Leseköpfe wie Hichi und für alle mit normalem Tasmota. Läuft schon SOLVUR mit 4 MB
+(unter <b>Informationen</b> steht bei „Flash nutzbar“ 4096 KB), nimm <code>…/lesekopf-esp8266-4m</code>.
+Für ESP32 die passende Adresse aus der Liste unten, z. B. bitShake SmartMeterReader Air: <code>…/lesekopf-esp32c3</code>
+(dort steht die Update-Seite direkt unter <code>http://&lt;IP&gt;/up</code>).</small></li>
+<li><b>Upgrade starten</b>. Bei 1 MB dauert es zwei Durchgänge, das läuft von selbst.</li></ol>
+<p style="margin-top:12px"><small>Wichtig: http ohne s, Tasmota kann kein https. Ist SOLVUR einmal drauf, steht die richtige Adresse schon drin,
+spätere Updates sind nur noch „Upgrade starten“. Ab lesekopf-9 stellt die SOLVUR-Firmware jede eingetragene
+SOLVUR-Adresse selbst auf die passende Variante.</small></p></div>
+<div class="card"><b>Schritt für Schritt</b><p style="margin:6px 0 0">Die ganze Einrichtung mit Zähler-Script und Verbindung zu SOLVUR:
+<a href="https://solvur.de/hilfe/ir-lesekopf">solvur.de/hilfe/ir-lesekopf</a></p></div>
+<div class="card"><b>Alle Adressen</b><table><tr><td><code>http://update.solvur.de/lesekopf</code></td><td>ESP8266 mit 1 MB, z. B. Hichi, und Leseköpfe mit normalem Tasmota</td></tr><tr><td><code>http://update.solvur.de/lesekopf-esp8266-4m</code></td><td>ESP8266, auf dem SOLVUR mit 4 MB läuft</td></tr><tr><td><code>http://update.solvur.de/lesekopf-esp32</code></td><td>ESP32</td></tr><tr><td><code>http://update.solvur.de/lesekopf-esp32c3</code></td><td>ESP32-C3</td></tr><tr><td><code>http://update.solvur.de/lesekopf-esp32s3</code></td><td>ESP32-S3</td></tr></table></div>
+</main></body></html>

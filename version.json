@@ -1,0 +1,41 @@
+{
+ "release": "lesekopf-19",
+ "stand": "2026-12-11T15:09:52Z",
+ "adressen": {
+  "lesekopf": {
+   "datei": "solvur-esp8266.bin.gz",
+   "bytes": 465576,
+   "md5": "0c06548462ae8482615bd06c26eeeed8"
+  },
+  "lesekopf-minimal": {
+   "datei": "solvur-minimal.bin.gz",
+   "bytes": 263670,
+   "md5": "9f7e7122f070c591941fb4c5a808d53e"
+  },
+  "lesekopf-esp8266-4m": {
+   "datei": "solvur-esp8266-4M.bin.gz",
+   "bytes": 523564,
+   "md5": "802119ff343b51391ffd0424bf284deb"
+  },
+  "lesekopf-esp8266-minimal": {
+   "datei": "solvur-minimal.bin.gz",
+   "bytes": 263670,
+   "md5": "9f7e7122f070c591941fb4c5a808d53e"
+  },
+  "lesekopf-esp32": {
+   "datei": "solvur-esp32.bin",
+   "bytes": 2382736,
+   "md5": "d09a7f1a67e8cea168cc60a3338fd7a2"
+  },
+  "lesekopf-esp32c3": {
+   "datei": "solvur-esp32c3.bin",
+   "bytes": 2398544,
+   "md5": "c6ec51ab9cf49aa3c165c900859e8b9b"
+  },
+  "lesekopf-esp32s3": {
+   "datei": "solvur-esp32s3.bin",
+   "bytes": 2275760,
+   "md5": "741b8cc94c962d57308548b123412bba"
+  }
+ }
+}
